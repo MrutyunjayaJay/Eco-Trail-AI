@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History - EcoTrail AI</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="dashboard-container">
+
+    
+    <div class="sidebar">
+      <div class="logo">
+        <img src="logo.jpeg" alt="logo">
+        <h2>EcoTrail AI</h2>
+      </div>
+
+      <ul class="menu">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="transport.html">Transport 🚗</a></li>
+        <li><a href="food.html">Food 🍔</a></li>
+        <li><a href="electricity.html">Energy 💡</a></li>
+        <li class="active"><a href="history.html">History 📜</a></li>
+      </ul>
+
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    
+    <div class="main-content">
+
+      <div class="header">
+        <h1>Carbon Footprint History</h1>
+        <p>Track your past CO₂ emissions records 📊</p>
+      </div>
+
+      
+      <div class="history-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Vehicle CO₂</th>
+              <th>Food CO₂</th>
+              <th>Electricity CO₂</th>
+              <th>Total CO₂</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody id="historyData">
+            
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="history.js"></script>
+
+  <script>
+    function logout() {
+      alert("Logged out successfully 🍀!");
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
